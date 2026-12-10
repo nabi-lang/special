@@ -17,7 +17,7 @@ so it runs on every target, wasm included.
 nabi add special
 ```
 
-Needs Nabi 0.1 or later.
+Needs Nabi 0.2 or later.
 
 ## Usage
 
