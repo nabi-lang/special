@@ -9,7 +9,7 @@
 // of the Hurwitz sum are positive for q > 0, so it keeps full relative
 // accuracy.
 
-use pkg::complex::{cgamma, cx, csinpi};
+use pkg::complex::{cgamma, csinpi, cx};
 use pkg::gammas::{digamma, gamma, lgamma, sinpi};
 use core::num::Complex;
 
